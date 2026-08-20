@@ -6,11 +6,11 @@ The complete user guide, migration procedures, rule documentation, configuration
 
 ## Open the Documentation
 
-[[Open the Data Migration Tool User Guide](https://andresvicente-winpak.github.io/DataMigrationTool/)](https://andresvicente-winpak.github.io/DataMigrationTool/)
+[Open the Data Migration Tool User Guide](https://andresvicente-winpak.github.io/DataMigrationTool/)](https://andresvicente-winpak.github.io/DataMigrationTool/)
 
 ## Repository
 
-[[View the DataMigrationTool source code](https://github.com/andresvicente-winpak/DataMigrationTool)](https://github.com/andresvicente-winpak/DataMigrationTool)
+[View the DataMigrationTool source code](https://github.com/andresvicente-winpak/DataMigrationTool)](https://github.com/andresvicente-winpak/DataMigrationTool)
 
 ---
 
